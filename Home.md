@@ -2,10 +2,10 @@ Welcome to the AggieFix_ wiki!
 
 
 Download Xcode
-[https://developer.apple.com/xcode/download/](https://developer.apple.com/xcode/download/)
+https://developer.apple.com/xcode/download/
 
 Framework (like Classes) reference
-[https://developer.apple.com/library/ios/documentation/Cocoa/Reference/Foundation/Classes/NSObject_Class/index.html#//apple_ref/occ/instm/NSObject/](https://developer.apple.com/library/ios/documentation/Cocoa/Reference/Foundation/Classes/NSObject_Class/index.html#//apple_ref/occ/instm/NSObject/)
+https://developer.apple.com/library/ios/documentation/Cocoa/Reference/Foundation/Classes/NSObject_Class/index.html#//apple_ref/occ/instm/NSObject/
 
 iOS Developer Library
 https://developer.apple.com/library/ios/navigation/

@@ -1,5 +1,7 @@
 Welcome to the AggieFix_ wiki!
 
+Look around Kellie's AggieFix wiki to get the basic ideas and check the links for your future reference
+(https://github.tamu.edu/kelliem2001/AggieFix/wiki)
 
 Download Xcode
 https://developer.apple.com/xcode/download/

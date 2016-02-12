@@ -1,17 +1,27 @@
 Welcome to the AggieFix_ wiki!
 
 WHAT WE WANT TO WORK ON NOW!
+
 (small ones)
+
 1. Make the screen auto-scroll when users type comments.
+
 2. Automatically attach photos when email is being sent.
+
 3. Allow users to view and check photos once they pick one.
+
 4. For category picker controller (the scroll), have the default value and prompt users to pick one if not picked (we don't want the default)
+
 5. also Ask the users when they click "send" if photos and location info is missing
+
 6. Change how pictures are displayed once picked (get rid of "Click for Picture" too).
+
 7. Allow users to enter the location manually.
 
 (big ones)
+
 1. History of Submission
+
 2. Central Authentication Service (CAS) with NetID
 
 * Look around Kellie's AggieFix wiki to get the basic ideas and check the links for your future reference

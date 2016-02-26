@@ -6,7 +6,7 @@ WHAT WE WANT TO WORK ON NOW!
 
 1. Make the screen auto-scroll when users type comments.
 
-2. Automatically attach photos when email is being sent.
+2. Allow users to attach more than one photos??
 
 3. Allow users to view and check photos once they pick one.
 

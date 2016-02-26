@@ -18,6 +18,8 @@ WHAT WE WANT TO WORK ON NOW!
 
 7. Allow users to enter the location manually.
 
+8. Take different actions when email is sent or cancelled (draft is saved, draft is deleted)
+
 (big ones)
 
 1. History of Submission

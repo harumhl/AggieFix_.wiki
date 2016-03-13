@@ -48,6 +48,7 @@ Information on CAS (Central Authentication Service) - basically TAMU login
 http://infrastructure.tamu.edu/auth/CAS/cas.html
 
 Example photos of the current app as of March 13th, 2016
+
 App in Home Screen
 <img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ app in home screen.PNG" width="320">
 

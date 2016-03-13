@@ -46,3 +46,5 @@ https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/Programmi
 
 Information on CAS (Central Authentication Service) - basically TAMU login
 http://infrastructure.tamu.edu/auth/CAS/cas.html
+
+[[https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ adding a picture.PNG]]

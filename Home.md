@@ -50,25 +50,33 @@ http://infrastructure.tamu.edu/auth/CAS/cas.html
 Example photos of the current app as of March 13th, 2016
 
 App in Home Screen
+
 <img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ app in home screen.PNG" width="320">
 
 Splash screen as the opp opens
+
 <img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ splash screen before app opens.PNG" width="320">
 
 Main Menus
+
 <img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ menus.PNG" width="320">
 
 Main Screen
+
 <img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ main.PNG" width="320">
 
 Selecting a category
+
 <img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ selecting a category.PNG" width="320">
 
 Adding a picture
+
 <img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ adding a picture.PNG" width="320">
 
 Adding location
+
 <img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ adding location.PNG" width="320">
 
 Confirmation before sending the email
+
 <img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ before sending an email.PNG" width="320">

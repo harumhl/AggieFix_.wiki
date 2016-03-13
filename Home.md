@@ -47,5 +47,12 @@ https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/Programmi
 Information on CAS (Central Authentication Service) - basically TAMU login
 http://infrastructure.tamu.edu/auth/CAS/cas.html
 
-[[https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ adding a picture.PNG]]
+Example photos of the current app as of March 13th, 2016
+<img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ app in home screen.PNG" width="320">
+<img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ splash screen before app opens.PNG" width="320">
+<img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ menus.PNG" width="320">
+<img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ main.PNG" width="320">
+<img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ selecting a category.PNG" width="320">
 <img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ adding a picture.PNG" width="320">
+<img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ adding location.PNG" width="320">
+<img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ before sending an email.PNG" width="320">

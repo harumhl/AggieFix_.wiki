@@ -48,4 +48,4 @@ Information on CAS (Central Authentication Service) - basically TAMU login
 http://infrastructure.tamu.edu/auth/CAS/cas.html
 
 [[https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ adding a picture.PNG]]
-<img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ adding a picture.PNG" width="48">
+<img src="https://github.com/harumhl/AggieFix_/blob/master/Example-photos/Aggiefix_ adding a picture.PNG" width="320">

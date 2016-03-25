@@ -12,13 +12,11 @@ WHAT WE WANT TO WORK ON NOW!
 
 4. For category picker controller (the scroll), have the default value and prompt users to pick one if not picked (we don't want the default)
 
-5. also Ask the users when they click "send" if photos and location info is missing
+5. Ask the users when they click "send" if photos and location info is missing
 
 6. Change how pictures are displayed once picked (get rid of "Click for Picture" too).
 
-7. Allow users to enter the location manually.
-
-8. Take different actions when email is sent or cancelled (draft is saved, draft is deleted)
+7. Take different actions when email is sent or cancelled (draft is saved, draft is deleted)
 
 (big ones)
 
